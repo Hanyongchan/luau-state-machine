@@ -1,0 +1,11 @@
+{
+  "name": "luau-state-machine",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "StateMachine": {
+        "$path": "src/StateMachine.luau"
+      }
+    }
+  }
+}
